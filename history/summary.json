@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 182,
-    "timeDay": 223,
-    "timeWeek": 182,
+    "time": 183,
+    "timeDay": 374,
+    "timeWeek": 219,
     "timeMonth": 220,
-    "timeYear": 175,
+    "timeYear": 176,
     "dailyMinutesDown": {
       "2026-03-10": 60
     }
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 164,
-    "timeDay": 223,
-    "timeWeek": 200,
-    "timeMonth": 204,
+    "timeDay": 145,
+    "timeWeek": 204,
+    "timeMonth": 201,
     "timeYear": 165,
     "dailyMinutesDown": {
       "2026-04-16": 95
@@ -50,10 +50,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 167,
-    "timeDay": 198,
-    "timeWeek": 161,
-    "timeMonth": 199,
+    "time": 166,
+    "timeDay": 85,
+    "timeWeek": 154,
+    "timeMonth": 188,
     "timeYear": 169,
     "dailyMinutesDown": {}
   },
@@ -63,16 +63,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/yukiko.app.ico",
     "slug": "gateway",
     "status": "up",
-    "uptime": "98.01%",
+    "uptime": "98.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 81,
-    "timeDay": 126,
-    "timeWeek": 98,
-    "timeMonth": 132,
-    "timeYear": 102,
+    "time": 82,
+    "timeDay": 83,
+    "timeWeek": 96,
+    "timeMonth": 121,
+    "timeYear": 103,
     "dailyMinutesDown": {
       "2026-03-10": 58
     }
@@ -89,10 +89,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
     "time": 231,
-    "timeDay": 218,
-    "timeWeek": 204,
-    "timeMonth": 227,
-    "timeYear": 231,
+    "timeDay": 187,
+    "timeWeek": 203,
+    "timeMonth": 225,
+    "timeYear": 230,
     "dailyMinutesDown": {
       "2026-02-11": 233,
       "2026-06-09": 219
@@ -109,10 +109,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
-    "time": 164,
-    "timeDay": 212,
-    "timeWeek": 201,
-    "timeMonth": 225,
+    "time": 165,
+    "timeDay": 182,
+    "timeWeek": 200,
+    "timeMonth": 223,
     "timeYear": 181,
     "dailyMinutesDown": {
       "2026-02-11": 232,
@@ -131,9 +131,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 164,
-    "timeDay": 250,
+    "timeDay": 179,
     "timeWeek": 206,
-    "timeMonth": 226,
+    "timeMonth": 224,
     "timeYear": 181,
     "dailyMinutesDown": {
       "2026-02-11": 232
@@ -151,9 +151,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 164,
-    "timeDay": 225,
-    "timeWeek": 205,
-    "timeMonth": 226,
+    "timeDay": 186,
+    "timeWeek": 204,
+    "timeMonth": 224,
     "timeYear": 181,
     "dailyMinutesDown": {
       "2026-02-11": 231
